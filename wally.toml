@@ -1,0 +1,36 @@
+[package]
+name = "owner/yourlibname"
+
+description = "description of package"
+
+version = "0.1.0"
+
+registry = "https://github.com/UpliftGames/wally-index"
+
+# or server
+realm = "shared"
+
+license = ""
+
+repository = "https://"
+
+authors = ["You <you mail>"]
+
+private = false
+
+exclude = [
+	"html"
+]
+
+
+[dependencies]
+
+
+[server-dependencies]
+
+
+[dev-dependencies]
+
+
+[place]
+shared-packages = "game.ReplicatedStorage.Packages"
